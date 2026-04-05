@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Kortfri Studentbevis</title>
+    <link rel="stylesheet" href="kortfri.css">
+</head>
+<body>
+    <div id="info">
+            <div id=infoFront>
+                <image id="image1" src="elements/element3.png"></image>
+            </div>
+        </div>
+    <div id="infoBak">
+        <div id="bakTekst">
+            <div id="DOB">
+                <div id="DOBLeft">
+                    <p id="DOBLeftText">Date of birth</p>
+                </div>
+                <div id="DOBRight">
+                    <p id="DOBRightText">22.12.2002</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="validContainer">
+        <p id="valid">Valid spring 2026</p>
+        <p id="text">This semester reciept is valdid from 01. Jan to 01. Aug</p>
+    </div>
+</body>
+<script>
+    console.log("running");
+    var infoFrontEl = document.querySelector("#info");
+    var infoBackEl = document.querySelector("#infoBak");
+
+    infoFrontEl.addEventListener("click",turnBack)
+    infoBackEl.addEventListener("click", turnFront);
+
+    function turnBack() {
+        infoFrontEl.style.transform ="rotateY(180deg)";
+        infoBackEl.style.transform ="rotateY(360deg)";
+    }
+
+    function turnFront() {
+        infoFrontEl.style.transform ="rotateY(360deg)";
+        infoBackEl.style.transform ="rotateY(180deg)";
+    }
+</script>
+</html>
